@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVAH | Rooftop Restaurant & Lounge | Meerut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">NOVAH</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">The Vibe</a></li>
+            <li><a href="#specialties">Signature</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#location">Find Us</a></li>
+        </ul>
+        <div class="burger" id="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: url('novah_rooftop_hero_1778133213259.png');">
+        <div class="hero-content">
+            <div class="badge reveal">The Ultimate Rooftop</div>
+            <h1 class="reveal delay-1">Feel The Sky</h1>
+            <p class="reveal delay-2">Fine Dining, Lounge & Party Spot atop M7 Mall, Meerut.</p>
+            <div class="hero-btns reveal delay-3">
+                <a href="#location" class="btn">Experience Now</a>
+                <a href="#menu" class="btn btn-outline">See The Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vibe/About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <span class="section-subtitle">Discover NOVAH</span>
+                    <h2>A World Above Meerut</h2>
+                    <p>Escape the ordinary. Perched atop M7 Mall, NOVAH offers a sophisticated blend of culinary excellence and breathtaking views. Whether it's a romantic dinner or a lively party, we provide the perfect setting.</p>
+                    
+                    <div class="vibe-features">
+                        <div class="vibe-item reveal">
+                            <div class="vibe-icon-wrapper">
+                                <div class="equalizer">
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                </div>
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <h3>Live Music</h3>
+                            <p>Soulful tunes every weekend.</p>
+                        </div>
+                        <div class="vibe-item reveal delay-1">
+                            <div class="vibe-icon-wrapper">
+                                <i class="fas fa-house-user pulse-icon"></i>
+                            </div>
+                            <h3>Mini Cabins</h3>
+                            <p>Private spaces for your close ones.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-container reveal delay-2">
+                    <div class="image-stack">
+                        <img src="novah_rooftop_hero_1778133213259.png" alt="Rooftop Vibe" class="stack-img">
+                        <div class="image-overlay-box">
+                            <h3>Vibe Like Never Before</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialties" class="specialties">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Signature Selection</span>
+                <h2>Chef's Masterpieces</h2>
+            </div>
+            <div class="menu-card-grid">
+                <div class="modern-card reveal">
+                    <img src="novah_sushi_platter_1778133234781.png" alt="Sushi" class="card-img reveal-scale">
+                    <div class="card-content">
+                        <h3>Artisan Sushi</h3>
+                        <p>Authentic Japanese rolls, crafted fresh.</p>
+                        <span class="card-price">₹499</span>
+                    </div>
+                </div>
+                <div class="modern-card reveal delay-1">
+                    <img src="menu_momos.png" alt="Momos" class="card-img reveal-scale">
+                    <div class="card-content">
+                        <h3>Kurkure Momos</h3>
+                        <p>The legendary crunch served with spicy dip.</p>
+                        <span class="card-price">₹249</span>
+                    </div>
+                </div>
+                <div class="modern-card reveal delay-2">
+                    <img src="menu_pizza.png" alt="Pizza" class="card-img reveal-scale">
+                    <div class="card-content">
+                        <h3>Thin Crust Magic</h3>
+                        <p>Wood-fired perfection with premium toppings.</p>
+                        <span class="card-price">₹420</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Explore Flavors</span>
+                <h2>Our Full Menu</h2>
+            </div>
+            
+            <div class="menu-tabs reveal">
+                <button class="menu-tab active" data-target="asian">Asian</button>
+                <button class="menu-tab" data-target="continental">Continental</button>
+                <button class="menu-tab" data-target="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-content">
+                <div class="menu-category active" id="asian">
+                    <div class="menu-grid">
+                        <div class="menu-item-modern reveal">
+                            <img src="menu_momos.png" alt="Momos" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>Kurkure Momos</h4>
+                                <p>Signature crunchy momos with red chili dip.</p>
+                                <span class="item-price">₹249</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-modern reveal delay-1">
+                            <img src="novah_sushi_platter_1778133234781.png" alt="Sushi" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>California Roll</h4>
+                                <p>Crab stick, avocado, and cucumber.</p>
+                                <span class="item-price">₹450</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-modern reveal">
+                            <img src="menu_parcels.png" alt="Zingy Parcels" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>Zingy Parcels</h4>
+                                <p>Cheesy paneer stuffed crispy pastries.</p>
+                                <span class="item-price">₹280</span>
+                            </div>
+                        </div>
+                        <div class="menu-item-modern reveal delay-1">
+                            <img src="menu_noodles.png" alt="Hakka Noodles" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>Hakka Noodles</h4>
+                                <p>Traditional wok-tossed vegetable noodles.</p>
+                                <span class="item-price">₹290</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" id="continental">
+                    <div class="menu-grid">
+                        <div class="menu-item-modern">
+                            <img src="menu_pizza.png" alt="Pizza" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>Margherita Pizza</h4>
+                                <p>Fresh mozzarella, basil, and tomato.</p>
+                                <span class="item-price">₹420</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-category" id="drinks">
+                    <div class="menu-grid">
+                        <div class="menu-item-modern">
+                            <img src="menu_cocktail.png" alt="Cocktail" class="menu-item-img">
+                            <div class="item-info">
+                                <h4>Signature Martini</h4>
+                                <p>Our house special blend of exotic spirits.</p>
+                                <span class="item-price">₹550</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="location-content">
+                <div class="location-info reveal">
+                    <h2 class="reveal-left">Meet Us At The Top</h2>
+                    <p>M7 Mall, Rooftop, Modipuram, Meerut.</p>
+                    <div class="info-box">
+                        <p><strong>Open Hours:</strong> 12:00 PM - 12:00 AM</p>
+                        <p><strong>Reservations:</strong> +91 999 000 1111</p>
+                    </div>
+                    <a href="https://maps.google.com" target="_blank" class="btn">Get Directions</a>
+                </div>
+                <div class="location-map reveal delay-1">
+                    <div class="image-stack">
+                        <img src="novah_rooftop_hero_1778133213259.png" alt="Location" class="stack-img" style="height: 400px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">NOVAH</div>
+            <p>&copy; 2026 NOVAH Restaurant & Lounge. Elevating Meerut's Dining Experience.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
